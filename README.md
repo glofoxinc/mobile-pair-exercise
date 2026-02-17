@@ -1,19 +1,6 @@
 # Instructions
 
-# Task 1 - Design decomposition - 10min
-Adding a new feature always bring new challenges, one of the most common challenges we face as a team is how to slice something to deliver the biggest value for customers with the smallest amount of work.
-
-This exercise asks the candidate to explore the different ways this piece of work could be approached.
-
-Problem statement:
-
-```
-Members want to be able to see Visits and attendance inside the profile screen
-```
-
-![Screenshot](public/design_decomposition.png)
-
-# Task 2 - Complete the form! - 35min (pair programming)
+# Task - Complete the form! - 35 - 45min (pair programming)
 
 ## Goal
 Implement an appointment form that:
